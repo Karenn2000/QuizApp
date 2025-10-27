@@ -1,0 +1,119 @@
+.container {
+  max-width: 550px;
+  margin: 20px auto;
+  padding: 30px;
+  background: linear-gradient(145deg, #ffffff, #f0f0f0);
+  border-radius: 20px;
+  box-shadow: 5px 5px 20px #d9d9d9, -5px -5px 30px #ffffff; 
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+
+.container h1 {
+  text-align: center;
+  color: #2d3748;
+  font-size: 2.2rem;
+  margin-bottom: 8px;
+  font-weight: 700;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.container hr {
+  border: none;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #667eea, transparent);
+  margin: 15px 0;
+}
+
+.container h2 {
+  color: #4a5568;
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: 600;
+  line-height: 1.3;
+  padding: 12px;
+  background: rgba(102, 126, 234, 0.05);
+  border-radius: 10px;
+  border: 1px solid #667eea
+}
+
+.container ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.container li {
+  padding: 14px 16px;
+  margin: 10px 0;
+
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 1rem;
+  color: #4a5568;
+  font-weight: 500;
+}
+
+.container li:hover {
+  transform: translateY(-2px);
+  border-color: #667eea;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.1);
+}
+
+.container li.selected {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  border-color: #667eea;
+  transform: translateY(-1px);
+}
+
+.container button {
+  display: block;
+  width: 180px;
+  margin: 20px auto;
+  padding: 14px 28px;
+  background: linear-gradient(-5deg, #c4b5e6 10%, #2b0641 100%);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 3px 10px rgba(102, 126, 234, 0.3);
+}
+
+.container button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.index {
+  text-align: center;
+  color: #718096;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-top: 15px;
+  padding: 8px;
+  background: rgba(113, 128, 150, 0.05);
+  border-radius: 8px;
+}
+
+.container .correct {
+  background: #dffff2;
+  background-color: #daf1eb;
+}
+
+.container .wrong {
+  background: #f5f1f1;
+  background-color: #f8d5d5;
+}

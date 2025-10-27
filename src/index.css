@@ -1,0 +1,8 @@
+*{
+  margin: 0;
+}
+body{
+  height: 100vh;
+  background-image: linear-gradient(#c4b5e6, #2b0641);
+  font-family: 'poppins';
+}
